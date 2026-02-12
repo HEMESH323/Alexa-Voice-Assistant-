@@ -1,0 +1,9 @@
+SpeechRecognition
+
+pyttsx3 
+
+PyWhatKit
+
+Wikipedia API
+
+PyJokes
